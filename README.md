@@ -2,7 +2,7 @@
 
 Aplicação web simples de lista de tarefas feita com HTML, CSS e JavaScript puro para praticar manipulação do DOM e persistência de dados no navegador.
 
-**Demo ao vivo:** [https://todo-list-riivdamv2-enildo.vercel.app](https://todo-list-riivdamv2-enildo.vercel.app)
+**Demo ao vivo:** [⁠[https://todo-list-enildo.vercel.app](https://todo-list-enildo.vercel.app)⁠)
 
 ## Funcionalidades
 
